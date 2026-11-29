@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T16:56:13+00:00",
+ "updated": "2026-11-29T01:21:51+00:00",
  "source": "https://mkwrs.com/mkworld/",
  "tracks": [
   {
@@ -564,14 +564,14 @@
   },
   {
    "track": "Mario Bros. Circuit 2",
-   "ms": 160848,
-   "time": "2'40\"848",
-   "player": "Optik",
-   "nation": "Australia",
+   "ms": 160640,
+   "time": "2'40\"640",
+   "player": "TheIta",
+   "nation": "Italy",
    "date": "2026-11-28",
-   "character": "Chargin' Chuck",
+   "character": "Bowser",
    "vehicle": "Reel Racer",
-   "video": "https://www.youtube.com/watch?v=0gF53v_C3lM",
+   "video": "https://www.youtube.com/watch?v=ESe6D6dhxBk",
    "url": "https://mkwrs.com/mkworld/display.php?track=Mario+Bros.+Circuit+2",
    "cat": "dlc",
    "n": 41
@@ -662,14 +662,14 @@
   },
   {
    "track": "Salty Salty Speedway 2",
-   "ms": 135250,
-   "time": "2'15\"250",
+   "ms": 135170,
+   "time": "2'15\"170",
    "player": "SpeZy",
    "nation": "UK",
-   "date": "2026-11-27",
+   "date": "2026-11-29",
    "character": "Toadette (Soft Server)",
    "vehicle": "Reel Racer",
-   "video": "https://www.youtube.com/watch?v=LBywQeMw0yY",
+   "video": "https://www.youtube.com/watch?v=lgCxk3fnHYs",
    "url": "https://mkwrs.com/mkworld/display.php?track=Salty+Salty+Speedway+2",
    "cat": "dlc",
    "n": 48
