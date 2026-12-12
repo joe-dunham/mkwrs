@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:35:31+00:00",
+ "updated": "2026-12-12T19:45:00+00:00",
  "source": "https://mkwrs.com/mkworld/",
  "tracks": [
   {
@@ -557,7 +557,7 @@
    "date": "2026-12-11",
    "character": "Luigi (All-Terrain)",
    "vehicle": "Dread Sled",
-   "video": null,
+   "video": "https://www.youtube.com/watch?v=OovVzHhHOks",
    "url": "https://mkwrs.com/mkworld/display.php?track=SNES+Vanilla+Lake+1",
    "cat": "dlc",
    "n": 40
