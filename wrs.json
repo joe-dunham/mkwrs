@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:45:00+00:00",
+ "updated": "2026-12-13T08:41:16+00:00",
  "source": "https://mkwrs.com/mkworld/",
  "tracks": [
   {
@@ -522,14 +522,14 @@
   },
   {
    "track": "SNES Choco Island 2",
-   "ms": 122453,
-   "time": "2'02\"453",
+   "ms": 122025,
+   "time": "2'02\"025",
    "player": "Ophelia",
    "nation": "Canada",
-   "date": "2026-10-31",
+   "date": "2026-12-13",
    "character": "Toad (Pro Racer)",
    "vehicle": "W-Twin Chopper",
-   "video": "https://www.youtube.com/watch?v=GBoNB3lAM48",
+   "video": "https://www.youtube.com/watch?v=EoXKPxIuD9Y",
    "url": "https://mkwrs.com/mkworld/display.php?track=SNES+Choco+Island+2",
    "cat": "dlc",
    "n": 38
@@ -662,14 +662,14 @@
   },
   {
    "track": "Salty Salty Speedway 2",
-   "ms": 134813,
-   "time": "2'14\"813",
+   "ms": 134501,
+   "time": "2'14\"501",
    "player": "SpeZy",
    "nation": "UK",
-   "date": "2026-12-09",
+   "date": "2026-12-12",
    "character": "Toadette (Conductor)",
    "vehicle": "Reel Racer",
-   "video": "https://www.youtube.com/watch?v=_YaPcDOLN6g",
+   "video": "https://www.youtube.com/watch?v=gvTNACZznDc",
    "url": "https://mkwrs.com/mkworld/display.php?track=Salty+Salty+Speedway+2",
    "cat": "dlc",
    "n": 48
