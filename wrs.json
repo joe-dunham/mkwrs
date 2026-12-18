@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:30:29+00:00",
+ "updated": "2026-12-18T20:34:40+00:00",
  "source": "https://mkwrs.com/mkworld/",
  "tracks": [
   {
@@ -522,14 +522,14 @@
   },
   {
    "track": "SNES Choco Island 2",
-   "ms": 122025,
-   "time": "2'02\"025",
+   "ms": 121840,
+   "time": "2'01\"840",
    "player": "Ophelia",
    "nation": "Canada",
-   "date": "2026-12-13",
+   "date": "2026-12-18",
    "character": "Toad (Pro Racer)",
    "vehicle": "W-Twin Chopper",
-   "video": "https://www.youtube.com/watch?v=EoXKPxIuD9Y",
+   "video": "https://www.youtube.com/watch?v=_p0e68qESfA",
    "url": "https://mkwrs.com/mkworld/display.php?track=SNES+Choco+Island+2",
    "cat": "dlc",
    "n": 38
@@ -620,14 +620,14 @@
   },
   {
    "track": "Airship Fortress 2",
-   "ms": 103608,
-   "time": "1'43\"608",
-   "player": "Logan",
-   "nation": "USA",
-   "date": "2026-12-11",
-   "character": "Toadette (Explorer)",
+   "ms": 103604,
+   "time": "1'43\"604",
+   "player": "Hooray",
+   "nation": "UK",
+   "date": "2026-12-18",
+   "character": "Toadette (Conductor)",
    "vehicle": "R.O.B. H.O.G.",
-   "video": "https://www.youtube.com/watch?v=Qdb6qOVjwtI",
+   "video": "https://www.youtube.com/watch?v=KRa6O85lDqI",
    "url": "https://mkwrs.com/mkworld/display.php?track=Airship+Fortress+2",
    "cat": "dlc",
    "n": 45
