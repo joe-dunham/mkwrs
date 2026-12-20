@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:15:43+00:00",
+ "updated": "2026-12-20T14:36:47+00:00",
  "source": "https://mkwrs.com/mkworld/",
  "tracks": [
   {
@@ -354,14 +354,14 @@
   },
   {
    "track": "Toad's Factory",
-   "ms": 111172,
-   "time": "1'51\"172",
-   "player": "ありすがわ",
-   "nation": "Japan",
-   "date": "2026-06-07",
+   "ms": 111147,
+   "time": "1'51\"147",
+   "player": "Lucid",
+   "nation": "Mexico",
+   "date": "2026-12-20",
    "character": "Wiggler",
    "vehicle": "Baby Blooper",
-   "video": "https://www.youtube.com/watch?v=V8jNG2zmMhU",
+   "video": "https://www.youtube.com/watch?v=iu5nQ5zGltg",
    "url": "https://mkwrs.com/mkworld/display.php?track=Toad%27s+Factory",
    "cat": "base",
    "n": 26
@@ -648,14 +648,14 @@
   },
   {
    "track": "Koopa Troopa Beach 2",
-   "ms": 86123,
-   "time": "1'26\"123",
+   "ms": 86121,
+   "time": "1'26\"121",
    "player": "Panda",
    "nation": "Australia",
-   "date": "2026-12-18",
+   "date": "2026-12-20",
    "character": "Donkey Kong",
-   "vehicle": "Tiny Titan",
-   "video": "https://www.youtube.com/watch?v=x8CXDKqEekM",
+   "vehicle": "Chargin' Truck",
+   "video": "https://www.youtube.com/watch?v=5-ZIjMEPvKY",
    "url": "https://mkwrs.com/mkworld/display.php?track=Koopa+Troopa+Beach+2",
    "cat": "dlc",
    "n": 47
