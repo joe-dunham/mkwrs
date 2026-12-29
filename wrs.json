@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:41:36+00:00",
+ "updated": "2026-12-29T22:15:25+00:00",
  "source": "https://mkwrs.com/mkworld/",
  "tracks": [
   {
@@ -508,14 +508,14 @@
   },
   {
    "track": "SNES Choco Island 1",
-   "ms": 89122,
-   "time": "1'29\"122",
+   "ms": 89113,
+   "time": "1'29\"113",
    "player": "EggDog",
    "nation": "France",
-   "date": "2026-11-22",
-   "character": "Bowser (Pro Racer)",
+   "date": "2026-12-29",
+   "character": "Bowser (Biker)",
    "vehicle": "Reel Racer",
-   "video": "https://www.youtube.com/watch?v=1XewJYDEtPw",
+   "video": "https://www.youtube.com/watch?v=GzdGExgDUrU",
    "url": "https://mkwrs.com/mkworld/display.php?track=SNES+Choco+Island+1",
    "cat": "dlc",
    "n": 37
