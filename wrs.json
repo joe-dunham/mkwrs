@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:29:25+00:00",
+ "updated": "2027-01-01T01:26:03+00:00",
  "source": "https://mkwrs.com/mkworld/",
  "tracks": [
   {
@@ -536,14 +536,14 @@
   },
   {
    "track": "SNES Koopa Beach 1",
-   "ms": 73891,
-   "time": "1'13\"891",
+   "ms": 73868,
+   "time": "1'13\"868",
    "player": "mika",
    "nation": "Nicaragua",
-   "date": "2026-12-05",
+   "date": "2026-12-31",
    "character": "Bowser (Biker)",
    "vehicle": "Stellar Sled",
-   "video": "https://www.youtube.com/watch?v=qBvC4_9IKFY",
+   "video": "https://www.youtube.com/watch?v=gAizHBtNdeE",
    "url": "https://mkwrs.com/mkworld/display.php?track=SNES+Koopa+Beach+1",
    "cat": "dlc",
    "n": 39
@@ -564,14 +564,14 @@
   },
   {
    "track": "Mario Bros. Circuit 2",
-   "ms": 160060,
-   "time": "2'40\"060",
+   "ms": 159708,
+   "time": "2'39\"708",
    "player": "Optik",
    "nation": "Australia",
-   "date": "2026-12-25",
+   "date": "2026-12-31",
    "character": "Chargin' Chuck",
    "vehicle": "Reel Racer",
-   "video": "https://www.youtube.com/watch?v=YHuGDklres0",
+   "video": "https://www.youtube.com/watch?v=wQcV7_d3gnw",
    "url": "https://mkwrs.com/mkworld/display.php?track=Mario+Bros.+Circuit+2",
    "cat": "dlc",
    "n": 41
@@ -608,12 +608,12 @@
    "track": "Wario Stadium 2",
    "ms": 124075,
    "time": "2'04\"075",
-   "player": "Lean",
-   "nation": "Germany",
-   "date": "2026-12-07",
-   "character": "Nabbit",
+   "player": "Sorendo",
+   "nation": "France",
+   "date": "2026-12-21",
+   "character": "Toadette (Soft Server)",
    "vehicle": "Reel Racer",
-   "video": "https://www.youtube.com/watch?v=PKBOPwnwU50",
+   "video": "https://www.youtube.com/watch?v=zhFKOqWjV4k",
    "url": "https://mkwrs.com/mkworld/display.php?track=Wario+Stadium+2",
    "cat": "dlc",
    "n": 44
